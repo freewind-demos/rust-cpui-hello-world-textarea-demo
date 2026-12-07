@@ -1,0 +1,8 @@
+[package]
+name = "rust-cpui-hello-world-textarea-demo"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# cpui 0.1.4 是本 demo 唯一的依赖，用 CPU 渲染原生窗口界面
+cpui = "0.1.4"
